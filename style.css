@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f7fa;
+}
+.container{
+    display: flex;
+    height: 600px;
+    width: 90%;
+    max-width: 1200px;
+    background-color: rgb(198, 250, 232);
+    border-radius: 18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    overflow:hidden;
+    
+}
+
+/**Left **/
+
+.left{
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#welcome{
+    margin-bottom: 10px;
+    text-align: center;
+}
+#descp{
+    margin-bottom: 25px;
+    text-align: center;
+    color: gray;
+}
+.input-group{
+    margin-bottom: 20px;
+    position:relative;
+}
+input{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #c6baba;
+    border-radius: 15px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 1rem;
+}
+input:focus{
+    border-color: #7ff685;
+    box-shadow: 4px 4px 5px rgba(36, 232, 42, 0.3);
+}
+input::placeholder{
+    font-size:18px;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition:0.3s;
+    font-size:20px;
+}
+button:hover{
+    background: #333;
+}
+.error{
+  color:red;
+  font-size:13px;
+  position:absolute;
+  bottom:-18px;
+  left:5px;
+}
+.register{
+    margin-top: 8px;
+}
+.register a{
+    text-decoration: none;
+    color: rgb(2, 103, 2);
+}
+.register a:hover{
+    text-decoration: underline;
+}
+
+/**right**/
+.right{
+    flex: 1;
+    background-color: #e8f5e9;
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+.right img{
+    width: 100%; 
+    height: auto;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.right h1{
+    color: #333;
+}
+.right p{
+    color: #333;
+}
+
+@media(max-width:768px){
+    .container{
+        flex-direction: column;
+        width:90%;
+        height:auto;
+    }
+}

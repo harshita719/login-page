@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <!-- left side -->
+
+        <div class="left">
+            <h1 id="welcome">Welcome Back!</h1>
+            <p id="descp">Simplify your workflow and boost your productivity <br> with this app. Get started for free</p>
+
+            <form id="loginform">
+                <div class="input-group">
+                    <input type="text" placeholder="Username" id="username">
+                    <small class="error"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" placeholder="Email" id="email">
+                    <small class="error"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="number" placeholder="Phone Number" id="number">
+                    <small class="error"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" placeholder="Password" id="password">
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit">Login</button>
+            </form>
+            <p class="register">Not a member? <a href="#">Register Now</a></p>
+        </div>
+        
+        <!--right side-->
+        <div class="right">
+            <img src="https://img.freepik.com/free-vector/hand-drawn-business-communication-concept_52683-76159.jpg?semt=ais_hybrid&w=740&q=80" alt="illustration">
+            <h2>Make your work easier</h2>
+            <p>Stay organized and productive</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
